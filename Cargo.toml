@@ -4,7 +4,6 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-winit = "0.30.13"
-wgpu = "30.0.1"
 anyhow = "1.0.104"
+glfw = "0.63.0"
 rand = "0.10.3"
